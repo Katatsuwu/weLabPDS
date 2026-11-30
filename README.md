@@ -12,7 +12,7 @@ Responsive dark-theme lab notebook for Labs 1–7, with fillable shared tables, 
 2. In Supabase SQL Editor, run the complete script in `supabase/schema.sql`.
 3. In Project Settings → API, copy the project URL and public anon/publishable key.
 4. Open the website, choose **Connect**, enter those two public values, and sign in with your group email via the email link.
-5. Groupmates use the same site and sign in with their own email. The database permits shared edits for authenticated users only; image storage stays private to signed-in users.
+5. Configure a custom SMTP provider in **Authentication → SMTP Settings** before signing in classmates. Supabase’s built-in mailer only sends to organization team members and is limited to 2 emails per hour.\n6. Groupmates use the same site and sign in with their own email. The database permits shared edits for authenticated users only; image storage stays private to signed-in users.
 
 The browser key is publishable; never put a service-role key in this website. RLS must remain enabled.
 
