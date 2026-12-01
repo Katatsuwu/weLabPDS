@@ -44,12 +44,13 @@
 <div class="kmap-panel"><div class="eyebrow">KARNAUGH MAP</div><div class="kmap-grid-wrap" id="mapWrap"></div><div class="eq-label">MINIMIZED SUM OF PRODUCTS</div><div class="equation" id="equation">Enter minterms to begin.</div><div class="terms" id="termList"></div><p style="margin-top:18px">Tap a cell to cycle it between <b>0 → 1 → X</b>. Row and column headers use Gray-code order.</p></div>
 </div>
 
+
+</section>
 <section id="icScreen" class="screen">
 <div class="hero"><div><div class="eyebrow">REFERENCE LIBRARY · 74-SERIES LOGIC</div><h1>IC schematics<span style="color:var(--teal)">.</span></h1><p>Common breadboard logic ICs, ranked roughly by how often they show up in introductory digital-logic labs. Pin diagrams are top-view DIP layouts; check the linked datasheet before wiring.</p></div></div>
 <div class="ic-tools"><label class="sr-only" for="icSearch">Search ICs</label><input id="icSearch" class="field" type="search" placeholder="Search by number, name, or function"><span class="micro" id="icCount">7 ICs · common to less common</span></div>
 <div class="ic-grid" id="icGrid"></div>
 <div class="footnote">“Most common” is a practical study order, not a measured worldwide ranking. Numbers shown use the 74LS family. Other suffixes (HC, HCT, etc.) can have different electrical behavior or pinouts; check the exact part datasheet.</div>
-</section>
 </section>
 </main>
 <div class="modal-backdrop" id="connectModal" role="dialog" aria-modal="true" aria-labelledby="connectTitle"><div class="modal"><h2 id="connectTitle">Connect the shared workspace</h2><p>Enter your Supabase project URL and public anon key. These are browser-safe values from Project Settings → API. Then sign in with your group email using a one-time link. Supabase’s built-in sender only emails project team members; configure custom SMTP before inviting classmates.</p><label class="micro" for="projectUrl">PROJECT URL</label><input id="projectUrl" class="field" placeholder="https://your-project.supabase.co"><label class="micro" for="anonKey">PUBLIC ANON / PUBLISHABLE KEY</label><input id="anonKey" class="field" placeholder="sb_publishable_… or anon key"><div class="modal-actions"><button class="btn" id="cancelConnect">Cancel</button><button class="btn primary" id="saveConfig">Save & connect</button></div><div id="authStep" class="hidden"><hr style="border:0;border-top:1px solid var(--line);margin:18px 0"><label class="micro" for="userEmail">GROUP EMAIL</label><input id="userEmail" type="email" class="field" placeholder="name@example.com"><div class="modal-actions"><button class="btn" id="signOutBtn">Sign out</button><button class="btn primary" id="emailLinkBtn">Send sign-in link</button></div></div></div></div>
